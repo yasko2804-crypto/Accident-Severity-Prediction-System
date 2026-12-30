@@ -1,0 +1,48 @@
+{
+  "best_model_name": "GradientBoosting",
+  "best_params": {},
+  "optimal_threshold": 0.05,
+  "test_metrics_at_optimal_threshold": {
+    "threshold": 0.05,
+    "accuracy": 0.9886,
+    "precision_killed": 0.0836,
+    "recall_killed": 0.1553,
+    "f1_killed": 0.1087,
+    "roc_auc": 0.8398,
+    "pr_auc": 0.0401,
+    "tp": 32,
+    "fp": 351,
+    "fn": 174,
+    "tn": 45634
+  },
+  "num_features": [
+    "AGE_CLEAN",
+    "AGE_MISSING",
+    "IS_WEEKEND",
+    "IS_NIGHT",
+    "HOUR_SIN",
+    "HOUR_COS",
+    "CRASH_MONTH"
+  ],
+  "cat_features": [
+    "PERSON_TYPE",
+    "PERSON_SEX",
+    "AGE_GROUP",
+    "EJECTION",
+    "POSITION_IN_VEHICLE",
+    "SAFETY_BUCKET",
+    "PED_LOCATION",
+    "PED_ROLE",
+    "FACTOR_1_BUCKET"
+  ],
+  "dropped_leakage_columns": [
+    "EMOTIONAL_STATUS",
+    "BODILY_INJURY",
+    "COMPLAINT"
+  ],
+  "train_rows": 184465,
+  "test_rows": 46191,
+  "train_killed": 817,
+  "test_killed": 206,
+  "base_fatality_rate": 0.00444
+}
